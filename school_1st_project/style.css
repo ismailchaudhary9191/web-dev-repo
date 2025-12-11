@@ -1,0 +1,418 @@
+
+
+
+body {
+    margin: 0px auto;
+    position: relative;
+    border: border-box;
+    font-family: arial;
+    width: 97%;
+    border: 2px solid rgb(250, 246, 246);
+    background-color: #e8fdfb;
+}
+
+body::before {
+    background: url(https://investin.org/cdn/shop/articles/How_to_Motivate_Yourself_to_Study.jpg?v=1640183354)
+    no-repeat center center/cover;
+    content: " ";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    opacity: 0.25;
+
+}
+
+
+.navbar {
+    background-color: rgb(0, 0, 35);
+    padding: 15px 0;
+    height: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    backdrop-filter: blur(15px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border: 5px double blue;
+    border-radius: 10px;
+
+
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 1000;
+    color: rgb(0, 255, 242);
+    letter-spacing: 1px;
+    margin-left: 20px;
+    text-shadow: 0 0 20px rgb(216, 253, 6)
+}
+
+.navbar ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar li {
+    list-style: none;
+    display: flex;
+    gap: 2rem
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: aliceblue;
+    margin: 0px 70px 0px 0px;
+    position: relative;
+    font-size: 1.05rem;
+    font-weight: 500;
+    /* padding-bottom: 5px; */
+    transition: 0.5s;
+    /* display: inline-block; */
+    /* backdrop-filter: blur(100%); */
+    
+}
+
+
+.navbar li a:hover {
+    color: #38bdf8;
+    text-shadow: 0 0 10px #38bdf8;
+    transform: translateY(-4px);
+    border-bottom: 3px solid rgb(113, 134, 228);
+    /* box-shadow: 0 0 15px 0px rgb(245, 246, 248); */
+
+
+}                     
+
+.btn {
+    display: flex;
+    padding: 0.5rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    background: #90d9f8;
+    color: #0f172a;
+    box-shadow: 0 0 15px #83d9fd;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 20px;
+}
+
+.btn:hover {
+    background: #0aa9f3;
+    box-shadow: 0 0 25px #0aa9f3;
+    transform: translateY(-4px);
+
+}
+
+marquee {
+    height: 30px;
+    width: 100%;
+    background: linear-gradient(gray,white,rgb(169, 234, 243),rgb(175, 175, 226));
+    color: black;
+    font-weight: 700;
+    font-size: 25px;
+    justify-content: center;
+    padding-top: 5px;
+    border: 4px double rgb(93, 94, 90);
+    border-radius: 15px;
+    /* box-shadow: 0 0 25px black; */
+}
+
+.pbtn {
+    margin-left: 50px;
+    /* margin-top: px; */
+    height: 50px;
+    width: 140px;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 22px;
+    border: 3px double rgb(249, 250, 249);
+    border-radius: 15px;
+    background: linear-gradient(to top right, black, rgb(0, 140, 255));
+    color: white;
+    box-shadow: 0 0 15px 2px #340a96;
+
+}
+
+.pbtn:hover {
+    transform: scale(1.1);
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.pbtn:checked {
+    background: #000000;
+    color: #055e99;
+}
+
+.con2:hover {
+    transform: scale(1.1);
+    transition: 0.5s ease;
+    background: #b6d9e9;
+    justify-content: center;
+}
+
+.container p {
+    text-align: center;
+
+}
+
+.h {
+    text-align: center;
+
+}
+
+.con2 {
+    background: #b6eaf5;
+    height: 250px;
+    width: 600px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-left: 380px;
+    box-shadow: 0 0 15px #0aa1e2;
+   
+
+
+}
+
+.h2 {
+    text-align: center;
+}
+
+.p1 {
+    text-align: center;
+}
+
+.b1 {
+    margin-left: 200px;
+    background: linear-gradient(to top right, black, rgb(0, 140, 255));
+    color: white;
+    height: 50px;
+    width: 200px;
+    margin-top: 30px;
+    font-size: 20px;
+    border-radius: 15px;
+    font-weight: 550;
+}
+
+.b1:hover {
+    background: linear-gradient(blue, black, red);
+    color: rgb(196, 227, 252);
+    transform: translateY(-6px);
+    cursor: pointer;
+}
+
+.linear {
+    width: 600px;
+    height: 100px;
+    background: linear-gradient(to bottom right, rgb(13, 13, 151), black 50%, red);
+    color: black;
+    text-align: center;
+    align-items: center;
+    margin-left: 380px;
+    box-shadow: 0 0 25px #0a8af3;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-top: 80px;
+    font-size: larger;
+    font-weight: 600;
+
+}
+
+.linear {
+    width: 600px;
+    height: 100px;
+    /* background: #0aa9f3; */
+    background: linear-gradient(to bottom right, rgb(13, 13, 151), black 50%, red);
+    color: black;
+    text-align: center;
+    align-items: center;
+    margin-left: 380px;
+    box-shadow: 0 0 25px #141516;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-top: 80px;
+    font-size: larger;
+    font-weight: 600;
+}
+
+
+
+#bbox1 {
+    background: #000000;
+    color: #0aa9f3;
+    height: 200px;
+    width: 200px;
+    font-weight: 700;
+    font-size: 30px;
+    font-style: oblique;
+    box-shadow: 0 0 25px #0a0252;
+    border: 2px solid wheat;
+}
+
+#bbox1:hover {
+    transform: rotate(180deg) scale(1.5) translate(60px);
+    transition: transform 3s ease;
+    color: black;
+    background: linear-gradient(to bottom left, red, rgb(255, 153, 0), pink, green, black);
+
+}
+
+.hh2 {
+    text-align: left;
+    margin-left: 170px;
+}
+
+.main {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 100px;
+    margin-top: 20px;
+}
+
+.cont1:hover {
+    transform: scale(1.1);
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.cont1 {
+    border: 7px double rgb(253, 237, 13);
+    text-align: left;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    background-color: #b6eaf5;
+    box-shadow: 0 0 25px #0d0c0e;
+}
+
+.cont2:hover {
+    transform: scale(1.1);
+    transition: 0.5s ease;
+    cursor: pointer;
+
+}
+
+.cont2 {
+    border: 7px double rgb(253, 237, 13);
+    text-align: left;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    background-color: #b6eaf5;
+    box-shadow: 0 0 25px #121113;
+
+}
+
+.cont3:hover {
+    transform: scale(1.1);
+    transition: 0.5s ease;
+    cursor: pointer;
+
+}
+
+.cont3 {
+    border: 7px double rgb(253, 237, 13);
+    text-align: left;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    background-color: #b6eaf5;
+    box-shadow: 0 0 25px #19171a;
+}
+
+#b1 {
+    background: rgb(218, 8, 8);
+    color: white;
+    border-radius: 10px;
+    height: 35px;
+    width: 70px;
+    font-size: medium;
+
+
+}
+
+#b2 {
+    background: yellow;
+    color: black;
+    border-radius: 10px;
+    height: 35px;
+    width: 80px;
+    font-size: medium;
+}
+
+#b3 {
+    background: rgb(5, 206, 5);
+    color: white;
+    border-radius: 10px;
+    height: 35px;
+    width: 70px;
+    font-size: medium;
+}
+
+.table table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 25px #05446e;
+}
+
+#row {
+    background: rgb(53, 51, 51);
+    font-weight: 600;
+    font-size: 23px;
+    color: #a1cde0;
+    border: 4px double rgb(0, 255, 255);
+
+
+}
+
+.row1 {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.table th,
+.table td {
+    border: 2px solid #382e57;
+    padding: 12px;
+    text-align: center;
+}
+
+.table{
+    margin-bottom: 50px;
+}
+
+.h22 {
+    margin-left: 70px;
+}
+
+#foot {
+    text-align: center;
+    height: max-content;
+    width: 100%;
+    border: 3px double yellow;
+    background: #150357;
+    border-radius: 25px;
+    font-size: larger;
+    font-weight: 500;
+    color: white;
+}
+
+#foot a {
+    text-decoration: none;
+}
+
+.anchor{
+    color: #a5dbf5;
+}
